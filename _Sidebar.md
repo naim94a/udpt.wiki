@@ -8,6 +8,6 @@
       * [Building On Windows](BuildWindows)
       * [Building On Linux](BuildLinux)
     * [Types of Trackers](TrackerTypes)
-    * [The UDP Tracker Protocol](UDPTrackerProtocol)
+    * [The BitTorrent UDP tracker protocol](The-BitTorrent-UDP-tracker-protocol)
   * [Donate!](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6735UFXPUM7BG)
   * [FAQ](FAQ)
