@@ -10,4 +10,4 @@ The BitTorrent technology allows users to download from users. So when you uploa
 
 # Why use a UDP tracker? #
 It doesn't really matter for the client's side. But it can make a big difference for Trackers with low bandwidth or with a high usage volume.
-The UDP Tracker protocol takes less than half the memory than HTTP, you can read more about this here: [The UDP Tracker Protocol](UDPTrackerProtocol.md).
+The UDP Tracker protocol takes less than half the memory than HTTP, you can read more about this here: [The UDP Tracker Protocol](The-BitTorrent-UDP-tracker-protocol).
