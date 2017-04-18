@@ -22,9 +22,11 @@ Simply type:
 ```
 git clone https://github.com/naim94a/udpt.git
 
-And then you need to login to github with your github account.
-If you do not have one you need to first register on github.com.
+
 ```
+You need to login to github with your github account.
+If you do not have one you need to first register on github.com.
+
 This will download the repository to a new directory "udpt".
 
 # Building #
