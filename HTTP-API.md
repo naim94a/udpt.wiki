@@ -8,4 +8,4 @@ Make a request to http://127.0.0.1:6969/api?action=add&hash=<i>&lt;40 character 
 The server should respond with a `{"success": true}` message.
 
 ### Removing a torrent via the API
-Same like adding a torrent; just replace `method=add` with `method=remove`.
+Same like adding a torrent; just replace `action=add` with `action=remove`.
