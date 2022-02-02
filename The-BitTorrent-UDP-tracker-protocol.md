@@ -22,6 +22,7 @@ Normal Announce:
   * t = 1: connection response
   * t = 2: announce request
   * t = 3: announce response
+
 Connection Timeouts:
   * t = 0: connection request
   * t = 15: connection request
