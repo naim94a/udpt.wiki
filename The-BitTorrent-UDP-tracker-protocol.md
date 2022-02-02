@@ -31,7 +31,7 @@ Connection Timeouts:
   * etc...
 
 # UDP Tracker Protocol #
-**All values are sent in Network byte order**. packets do not have a set size since future extensions may extend this protocol.
+**All values are sent in Network byte order** (big-endian). packets do not have a set size since future extensions may extend this protocol.
 
 Before announcing or scraping, you need a connection-id (must be valid for at least two minutes). Before the client sends the connection request, it must create a random transaction id.
 
